@@ -11,14 +11,14 @@
 ---
 
 ## Структура проекта
-
+```
 ├── Coursach_part_1.ipynb
 ├── Coursach_part_2.ipynb
 ├── Coursach_part_3.ipynb
 ├── Coursach_part_4.ipynb
 ├── Coursach_part_5.ipynb
 └── README.md
-
+```
 
 ---
 
